@@ -9,5 +9,5 @@ Welcome to the Lab-1-report wiki!
 * Ionic CLI
 
 all these softwares are used for project management.
-the installation proof of these softwares are shown below,![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(5).png)![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(47).png)![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(48).png)![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(49).png)
+the installation proof of these softwares are shown below,![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(5).png)![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(47).png)![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(48).png)![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(49).png)![](https://github.com/karishma78/Lab-1-report/blob/master/Screenshot%20(50).png)
 
